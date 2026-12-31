@@ -6,3 +6,11 @@ langchain-groq
 langchain-google-genai
 langchain-anthropic
 ipykernel
+langchain-tavily
+langchain-community
+wikipedia
+langgraph
+# SQL Server Memory
+langgraph-checkpoint-mssql
+sqlalchemy
+pyodbc
